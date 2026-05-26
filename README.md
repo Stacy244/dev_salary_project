@@ -1,1 +1,2 @@
-# dev_salary_project
+pip freeze > requirement.txt
+when pushing create a git ignore file

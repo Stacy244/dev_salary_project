@@ -1,0 +1,13 @@
+/devSalaryVenv
+
+/data/raw
+/data/cleaned
+
+/src/__pycache__
+
+# Ignore the Python virtual environment
+devSalaryVenv/
+
+# Ignore data files
+data/raw/
+*.csv
